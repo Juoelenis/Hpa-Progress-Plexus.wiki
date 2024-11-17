@@ -1,1 +1,19 @@
-hpp wiki is WIKI! not a helper's site! for help contact us on discord!
+# Hpa Progress Plexus
+### Hpa Progress Plexus is a project dedicated to the recreation and revitalization of the early web, piece by piece. The goal is to capture the essence and aesthetic of the internet as it existed during its formative years, blending nostalgia with modern web technologies. This project aims to provide an authentic experience of the past, focusing on recreating the look, feel, and functionality of vintage web pages and applications while ensuring compatibility with current browsers and devices.
+
+# Key Features:
+### Piece-by-Piece Recreation: Each component of the project focuses on replicating specific aspects of early web design, from static HTML pages to the simpler interactivity and graphics of the '90s and early 2000s.
+### Retro Aesthetics: Emulating early internet layouts, styles, and color schemes with pixelated fonts, simple CSS, and iconic design choices that define the web's early years.
+### Modern Compatibility: While the project seeks to recreate the old web, it ensures full functionality in modern browsers, offering a nostalgic experience that works seamlessly today.
+### Open Source: The repository is open for contributions, allowing developers to participate in bringing the past back to life. Anyone can help by recreating new pieces of the web, fixing bugs, or improving the user experience.
+### Purpose & Vision:
+The purpose of Hpa Progress Plexus is to provide an educational and immersive experience of the early web. By revisiting and rebuilding classic web components, the project invites both nostalgic internet users and modern web developers to appreciate the evolution of online spaces. The project also serves as a platform for learning, experimentation, and exploration of how the web has progressed over time.
+
+# Getting Started:
+To contribute or get started with the project, clone the repository and check out the issues section for current tasks and ideas. Contributions in the form of new page recreations, UI enhancements, or general improvements are always welcome.
+
+# Technologies Used:
+HTML for structure
+CSS for styling (mimicking older design trends)
+JavaScript for basic interactivity
+Retro Libraries and Frameworks for vintage design aesthetics
