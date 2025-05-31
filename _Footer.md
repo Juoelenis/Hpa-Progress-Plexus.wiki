@@ -2,7 +2,7 @@
 ### Hpa Progress Plexus is a project dedicated to the recreation and revitalization of the early web, piece by piece. The goal is to capture the essence and aesthetic of the internet as it existed during its formative years, blending nostalgia with modern web technologies. This project aims to provide an authentic experience of the past, focusing on recreating the look, feel, and functionality of vintage web pages and applications while ensuring compatibility with current browsers and devices.
 
 # Key Features:
-### Piece-by-Piece Recreation: Each component of the project focuses on replicating specific aspects of early web design, from static HTML pages to the simpler interactivity and graphics of the '90s and early 2000s.
+### Piece-by-Piece Recreation: Each component of the project focuses on replicating specific aspects of early web design, from static HTML pages to the simpler interactivity and graphics pages
 ### Retro Aesthetics: Emulating early internet layouts, styles, and color schemes with pixelated fonts, simple CSS, and iconic design choices that define the web's early years.
 ### Modern Compatibility: While the project seeks to recreate the old web, it ensures full functionality in modern browsers, offering a nostalgic experience that works seamlessly today.
 ### Open Source: The repository is open for contributions, allowing developers to participate in bringing the past back to life. Anyone can help by recreating new pieces of the web, fixing bugs, or improving the user experience.
