@@ -1,19 +1,17 @@
-# Hpa Progress Plexus
-### Hpa Progress Plexus is a project dedicated to the recreation and revitalization of the early web, piece by piece. The goal is to capture the essence and aesthetic of the internet as it existed during its formative years, blending nostalgia with modern web technologies. This project aims to provide an authentic experience of the past, focusing on recreating the look, feel, and functionality of vintage web pages and applications while ensuring compatibility with current browsers and devices.
+![hpp-n-l-p](https://github.com/user-attachments/assets/e5bfbf1f-7c1d-4739-8a0b-7c975eb5180c)
 
-# Key Features:
-### Piece-by-Piece Recreation: Each component of the project focuses on replicating specific aspects of early web design, from static HTML pages to the simpler interactivity and graphics pages
-### Retro Aesthetics: Emulating early internet layouts, styles, and color schemes with pixelated fonts, simple CSS, and iconic design choices that define the web's early years.
-### Modern Compatibility: While the project seeks to recreate the old web, it ensures full functionality in modern browsers, offering a nostalgic experience that works seamlessly today.
-### Open Source: The repository is open for contributions, allowing developers to participate in bringing the past back to life. Anyone can help by recreating new pieces of the web, fixing bugs, or improving the user experience.
-### Purpose & Vision:
-The purpose of Hpa Progress Plexus is to provide an educational and immersive experience of the early web. By revisiting and rebuilding classic web components, the project invites both nostalgic internet users and modern web developers to appreciate the evolution of online spaces. The project also serves as a platform for learning, experimentation, and exploration of how the web has progressed over time.
+# 🌐 HPP – Hpa Progress Plexus
 
-# Getting Started:
-To contribute or get started with the project, clone the repository and check out the issues section for current tasks and ideas. Contributions in the form of new page recreations, UI enhancements, or general improvements are always welcome.
+**HPP (HPA Progress Plexus)** is a self-hostable, decentralized web-based platform designed as an alternative to the traditional internet. Built for the **Intarenet** (local/offline networks), HPP is especially useful in **homes**, **schools**, and for **individuals** seeking reliable, local-first digital communication and collaboration.
 
-# Technologies Used:
-HTML for structure
-CSS for styling (mimicking older design trends)
-JavaScript for basic interactivity
-Retro Libraries and Frameworks for vintage design aesthetics
+---
+
+## 🚀 Features
+
+- 🖧 Peer-to-peer local network communication
+- 🧠 Simple, web-based interface using HTML/CSS/JavaScript
+- 🔌 Fully self-hostable – no internet required
+- 🏠 Perfect for local environments like homes or classrooms
+- 📚 Great educational tool for learning about networks & web tech
+
+---
